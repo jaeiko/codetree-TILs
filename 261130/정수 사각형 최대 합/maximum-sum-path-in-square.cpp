@@ -45,12 +45,7 @@ int main() {
         }
     }
 
-    // 마지막 행에서 가장 큰 값 찾기
-    for (int j = 0; j < n; j++) {
-        ans = max(ans, dp[n-1][j]);
-    }
-
-    cout << ans << '\n';
+    cout << dp[n-1][n-1] << '\n';
 
     return 0;
 }
