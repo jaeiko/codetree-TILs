@@ -3,7 +3,7 @@ arr = list(map(int, input().split()))
 
 # Please write your code here.
 
-for i in range(n-1):
+for i in range(n):
     min_idx = i
 
     for j in range(i+1, n):
